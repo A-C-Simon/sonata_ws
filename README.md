@@ -25,6 +25,10 @@ CloudDiffusion completes dense 3D scenes from sparse LiDAR point clouds on Seman
 
 `sonata-workspace/README.md` is the original development guide. Some scripts still contain machine-specific absolute paths; adjust them to your setup.
 
+## License
+
+Code: MIT, see [LICENSE](LICENSE). The `ml-depth-pro/` submodule keeps its own licence. The model weights on Hugging Face are also MIT.
+
 ## Citation
 
 ```bibtex
